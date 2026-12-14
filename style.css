@@ -1,0 +1,78 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: dimgray;
+    background-image: url(mountain1.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center top;
+}
+
+.container {
+    position: relative;
+}
+
+.clock {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background-color: rgb(35, 35, 36);
+    border: 2px solid black;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-image: url(mountain2.jpg);
+
+}
+
+.clock span {
+    position: absolute;
+    text-align: center;
+    transform: rotate(calc(30deg*var(--i)));
+    inset: 12px;
+}
+
+.clock span b {
+    display: inline-block;
+    transform: rotate(calc(-30deg*var(--i)));
+    font-size: 20px;
+    color: rgb(248, 246, 246);
+}
+
+.clock::before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: white;
+    border-radius: 50px;
+    z-index: 10;
+}
+
+.hand {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+}
+
+.hand i {
+    width: 6px;
+    height: var(--h);
+    background-color: var(--clr);
+    border-radius: 8px;
+    transform-origin: bottom center;
+    position: absolute;
+}
